@@ -33,3 +33,7 @@ The build copies the runtime DLLs and resources to the output directory. The gam
 | Esc | Pause or resume during a mission |
 
 Game source is in `ProjectFPS/src`, assets are in `ProjectFPS/resources`, and the bundled third-party dependencies are in `libraries`.
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE). You're free to use, study and change this code for any noncommercial purpose. Commercial use needs my written permission. Bundled third-party libraries (such as GLFW under `libraries/`) keep their own licences.
